@@ -6,7 +6,7 @@ node = "26.13.0"
 "aqua:pnpm/pnpm" = "12.14.0"
 # Rust intentionally tracks the stable channel for this Rust library.
 rust = { version = "stable", profile = "minimal", components = "clippy,rustfmt" }
-"aqua:zizmorcore/zizmor" = "1.31.1"
+"aqua:zizmorcore/zizmor" = "1.33.1"
 
 "cargo:cargo-deny" = "0.20.2"
 "cargo:cargo-mutants" = "27.1.0"
